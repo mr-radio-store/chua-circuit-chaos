@@ -1,0 +1,8 @@
+{
+    "simulation_name": "Hybrid Maglev with EM Detachment",
+    "timestamp": "2026-02-10T11:19:30.823870",
+    "n_wheels": 4,
+    "detach_wheel": 3,
+    "detach_time_s": 3.0,
+    "detach_duration_s": 1.5
+}
